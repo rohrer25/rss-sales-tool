@@ -3,7 +3,7 @@
 // fetch handler keeps an old shell until the version changes, so this bump is what
 // makes an installed iPad pick up the new price sheet.
 // (Prior: v6 -> v7 on 2026-11-13, MaxStax in-furrow block added.)
-const CACHE_VERSION = 'rss-sales-v8';
+const CACHE_VERSION = 'rss-sales-v9';
 const SHELL_CACHE = CACHE_VERSION + '-shell';
 const PDF_CACHE   = CACHE_VERSION + '-pdfs';
 
